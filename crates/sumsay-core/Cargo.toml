@@ -1,0 +1,22 @@
+[package]
+name = "sumsay-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+bigdecimal = { version = "0.4", features = ["serde"] }
+jiff = { version = "0.2.35", default-features = false, features = ["alloc", "std", "serde", "tzdb-bundle-always"] }
+jiff-tzdb = "0.1.8"
+num-bigint = "0.4"
+num-traits = "0.2"
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
+
+[lints]
+workspace = true

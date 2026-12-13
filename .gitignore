@@ -1,0 +1,12 @@
+/target/
+*.db
+*.db-shm
+*.db-wal
+*.lock
+.env
+/sumsay-state/
+
+!Cargo.lock
+runtime.token
+*.sqlite*
+/dist/

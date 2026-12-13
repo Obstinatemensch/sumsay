@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <title>SumSay Calculator</title>
+    <link rel="stylesheet" href="/ui/app.css">
+    <script src="/ui/app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="page-width brand-row">
+        <div>
+          <p class="eyebrow">Local calculator</p>
+          <h1>SumSay Calculator</h1>
+        </div>
+        <span class="stateless-badge">Stateless MCP</span>
+      </div>
+    </header>
+
+    <main class="page-width calculator-flow">
+      <section class="panel calculator-panel" aria-labelledby="calculator-heading">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">calculator.evaluate</p>
+            <h2 id="calculator-heading">Source</h2>
+          </div>
+        </div>
+
+        <form id="calculator-form" novalidate>
+          <label class="sr-only" for="expression">SumSay source</label>
+          <textarea
+            id="expression"
+            name="expression"
+            rows="5"
+            required
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="off"
+            aria-describedby="source-shortcut"
+            placeholder="Try: 1,000 − 25%"
+          ></textarea>
+
+          <div class="form-actions">
+            <button id="evaluate" class="primary-action" type="submit">Evaluate</button>
+            <button id="clear" class="secondary-action" type="button">Clear</button>
+            <span id="source-shortcut" class="shortcut-hint"><kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>Enter</kbd></span>
+          </div>
+        </form>
+
+        <p id="operation-status" class="sr-only" role="status" aria-live="polite"></p>
+      </section>
+
+      <details id="guide" class="panel guide-panel">
+        <summary>
+          <span>Guide &amp; examples</span>
+          <span class="summary-hint">Open reference</span>
+        </summary>
+        <p id="guide-status" class="guide-status" aria-live="polite" hidden></p>
+        <div id="guide-content" class="guide-content" hidden></div>
+      </details>
+
+      <section id="result-card" class="panel result-card" aria-labelledby="result-heading" hidden>
+        <div class="panel-heading">
+          <div>
+            <p id="result-eyebrow" class="eyebrow">Evaluation result</p>
+            <h2 id="result-heading">Result</h2>
+          </div>
+          <span id="result-state" class="result-state" aria-live="polite"></span>
+        </div>
+
+        <div id="result-summary" class="result-summary">
+          <p class="result-label">Display value</p>
+          <output id="display-value" class="display-value">—</output>
+        </div>
+
+        <section id="interpretation-section" class="interpretation" aria-labelledby="interpretation-heading" hidden>
+          <h3 id="interpretation-heading">Interpreted as</h3>
+          <div id="interpretation-list" class="interpretation-list"></div>
+        </section>
+
+        <section id="diagnostics-section" class="diagnostics" aria-labelledby="diagnostics-heading" hidden>
+          <h3 id="diagnostics-heading">Diagnostics</h3>
+          <ul id="diagnostics-list"></ul>
+        </section>
+
+        <details class="technical-details">
+          <summary>Technical details</summary>
+          <dl class="result-grid">
+            <div>
+              <dt>Canonical value</dt>
+              <dd id="canonical-value">—</dd>
+            </div>
+            <div>
+              <dt>Typed value</dt>
+              <dd><pre id="typed-value" class="compact-json">—</pre></dd>
+            </div>
+            <div>
+              <dt>Bindings</dt>
+              <dd><pre id="bindings-value" class="compact-json">—</pre></dd>
+            </div>
+            <div>
+              <dt>Profile</dt>
+              <dd><pre id="profile-value" class="compact-json">—</pre></dd>
+            </div>
+            <div>
+              <dt>Engine version</dt>
+              <dd id="engine-version">—</dd>
+            </div>
+            <div>
+              <dt>Catalog version</dt>
+              <dd id="catalog-version">—</dd>
+            </div>
+            <div>
+              <dt>Place aliases</dt>
+              <dd id="place-alias-catalog-version">—</dd>
+            </div>
+          </dl>
+        </details>
+      </section>
+
+      <section id="error-card" class="panel error-card" aria-labelledby="error-heading" hidden>
+        <p class="eyebrow">Request unavailable</p>
+        <h2 id="error-heading">Could not evaluate</h2>
+        <p id="error-message" role="alert"></p>
+        <details id="error-details-wrap" class="technical-details" hidden>
+          <summary>Technical details</summary>
+          <pre id="error-details" class="compact-json"></pre>
+        </details>
+      </section>
+
+      <details class="panel raw-panel">
+        <summary>Raw MCP request and response</summary>
+        <div class="raw-grid">
+          <section aria-labelledby="request-json-heading">
+            <h2 id="request-json-heading">Request</h2>
+            <pre id="request-json" class="raw-json">No request sent yet.</pre>
+          </section>
+          <section aria-labelledby="response-json-heading">
+            <h2 id="response-json-heading">Response</h2>
+            <pre id="response-json" class="raw-json">No response received yet.</pre>
+          </section>
+        </div>
+      </details>
+    </main>
+  </body>
+</html>
