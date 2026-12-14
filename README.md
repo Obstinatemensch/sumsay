@@ -1,4 +1,4 @@
-# SumSay
+![SumSay — Natural language calculator](docs/wordmark.svg)
 
 [![Test and build](https://github.com/Obstinatemensch/sumsay/actions/workflows/check.yml/badge.svg)](https://github.com/Obstinatemensch/sumsay/actions/workflows/check.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-2443d9)](LICENSE)
@@ -6,6 +6,8 @@
 **A natural language calculator that runs on your computer.** Type a question, mix units, or combine expressions in a notebook. A deterministic Rust parser does the math locally, with no model or API key.
 
 [Download for Windows](https://github.com/Obstinatemensch/sumsay/releases/latest) · [Calculator guide](docs/guide.md) · [Runtime integration](crates/sumsay-runtime/README.md)
+
+[Try the interactive web demo](https://prayag-krishna.vercel.app/projects/sumsay/) for a subset of the calculator.
 
 ## Try a calculation
 
@@ -19,6 +21,8 @@
 | `show 255 in hexadecimal` | 0xff |
 
 SumSay also handles scientific functions, time zones, dates, ranges and statistics. The [guide](docs/guide.md) explains supported phrases, precision and parser limits.
+
+![SumSay calculating the mean of two lengths expressed in different units](docs/calculator.png)
 
 ## Run on Windows x64
 

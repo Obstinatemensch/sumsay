@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" width="1000" height="270" role="img" aria-label="SumSay — a natural language calculator">
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#6987de" opacity=".36"/></pattern></defs>
+<rect width="1000" height="270" rx="18" fill="#0b1328"/>
+<rect width="1000" height="270" rx="18" fill="url(#dots)"/>
+<g transform="translate(54 62)"><path d="M27 0H122Q149 0 149 27V110Q149 137 122 137H64L27 162V137Q0 137 0 110V27Q0 0 27 0" fill="#425ffc"/><path d="M108 44V32H42L80 69 42 106H108V94" stroke="white" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g>
+<text x="237" y="151" font-size="97" font-family="Georgia,serif" letter-spacing="-5" fill="white">Sum<tspan font-style="italic" fill="#a9bbff">Say</tspan></text>
+<text x="242" y="193" font-size="18" font-family="Arial,sans-serif" fill="#cedaff">Natural language calculator</text>
+<g font-family="monospace" font-size="21"><text x="632" y="105" fill="#e0e6ff">mean([1 m, 120 cm])</text><path d="M632 128H940" stroke="#334575"/><text x="632" y="184" fill="#9beacd" font-size="35">= 1.1 m</text></g></svg>
